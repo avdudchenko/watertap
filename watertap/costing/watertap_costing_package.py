@@ -295,6 +295,7 @@ class WaterTAPCostingBlockData(FlowsheetCostingBlockData):
             name (optional) - the name of the Expression for the specific
                               energy consumption (default: specific_energy_consumption)
         """
+        self.aggregate_flow_electricity.display()
 
         self.add_component(
             name,

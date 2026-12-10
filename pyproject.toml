@@ -36,14 +36,14 @@ keywords = [
     "desalination",
     "nawi",
 ]
-version = "1.8.0.dev0"
+version = "1.9.0.dev0"
 
 dependencies = [
     # primary requirements for unit and property models
     # allow X.Y.Z stable release(s) and X.Y+1.dev0 (i.e. the main branch after X.Y.Z)
     # disallow X.Y+1.0rc0 (i.e. forcing a manual update to this requirement)
-    "idaes-pse>=2.12.0",
-    "pyomo>=6.6.1",
+    "idaes-pse>=2.13.0",
+    "pyomo >=6.9.5",
     "watertap-solvers",
     "pyyaml",            # watertap.core.wt_database
     # for parameter_sweep
@@ -63,16 +63,16 @@ testing = [
     # treebeardtech/nbmake#121
     "nbmake!=1.5.1",
     "nbconvert",
-    "idaes-flowsheet-processor>=0.3.0",
+    "idaes-flowsheet-processor>=0.3.2",
 ]
-notebooks = ["jupyter", "ipykernel"]
+notebooks = ["jupyter", "ipykernel", "ipywidgets"]
 oli_api = [
     "requests",
     "cryptography", # for encrypting OLI credentials
 ]
 
 reaktoro = [
-    "reaktoro-pse>=0.4.0",
+    "reaktoro-pse>=0.4.1",
 ]
 
 exposan = [
@@ -80,7 +80,7 @@ exposan = [
 ]
 
 dev = [
-    "black==26.3.1",
+    "black",
     "pre-commit",
 
     # coverage
